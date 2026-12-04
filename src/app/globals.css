@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Sistem desain Kelola Masjid — lihat design/Komponen.dc.html */
+@theme {
+  --color-hijau: #0f4c3a;
+  --color-hijau-gelap: #0a3628;
+  --color-hijau-muda: #e3eee7;
+  --color-hijau-pucat: #d6e5dc;
+  --color-pasir: #f6f1e6;
+  --color-kartu: #fffdf8;
+  --color-garis: #e5dbc6;
+  --color-garis-muda: #efe7d6;
+  --color-emas: #b8862b;
+  --color-emas-teks: #7a560f;
+  --color-emas-muda: #f6ebd3;
+  --color-masuk: #1e7a4c;
+  --color-masuk-muda: #e3f1e7;
+  --color-keluar: #a8381e;
+  --color-keluar-muda: #f8e6df;
+  --color-keluar-gelap: #7e2a15;
+  --color-tunggu: #6f4a06;
+  --color-tunggu-muda: #fbefd6;
+  --color-tinta: #1d2823;
+  --color-redup: #58635d;
+
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-pasir);
+  color: var(--color-tinta);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.angka {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-emas);
+  outline-offset: 2px;
+}
+
+@media print {
+  .tanpa-cetak {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff;
+  }
+}
