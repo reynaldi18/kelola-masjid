@@ -107,3 +107,7 @@ src/app/api/           kartu Kas Jumat (PNG) dan ekspor CSV
 
 - Jadwal sholat dihitung dari koordinat masjid dengan kriteria Kemenag (Subuh 20°, Isya 18°, ihtiyat 2 menit). Cocokkan dengan jadwal resmi Kemenag setempat sebelum dipakai.
 - Kode QRIS di halaman publik masih **contoh**. Isi `masjid.qris_gambar_url` dan `qris_nmid` dengan QRIS resmi sebelum halaman dibagikan.
+
+## Lisensi
+
+[MIT](LICENSE). Bebas dipakai, diubah, dan dibagikan, termasuk untuk masjid lain, selama pemberitahuan hak cipta dan lisensi tetap disertakan.
